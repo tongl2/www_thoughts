@@ -2,6 +2,7 @@
 title: 无所不备，则无所不寡：AI Coding 时代为什么依然要追求最简实现
 author: Tong
 date: 2026-12-18 01:25
+updated: 2026-12-22 10:16
 tags:
   - AI
   - AI Coding
